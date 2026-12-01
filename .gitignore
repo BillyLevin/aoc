@@ -3,5 +3,8 @@
 
 !Cargo.toml
 !Cargo.lock
+!README.md
+!new-day.nu
 
-!day-*/
+!20*/
+!20*/day-*/

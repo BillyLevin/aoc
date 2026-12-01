@@ -1,7 +1,6 @@
 [package]
-name = "day-09"
+name = "aoc-2025-day-04"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-itertools = { workspace = true }

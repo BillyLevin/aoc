@@ -3,57 +3,61 @@
 version = 4
 
 [[package]]
-name = "day-01"
+name = "aoc-2025-day-01"
 version = "0.1.0"
 
 [[package]]
-name = "day-02"
+name = "aoc-2025-day-02"
 version = "0.1.0"
 
 [[package]]
-name = "day-03"
+name = "aoc-2025-day-03"
 version = "0.1.0"
 
 [[package]]
-name = "day-04"
+name = "aoc-2025-day-04"
 version = "0.1.0"
 
 [[package]]
-name = "day-05"
+name = "aoc-2025-day-05"
 version = "0.1.0"
 
 [[package]]
-name = "day-06"
+name = "aoc-2025-day-06"
 version = "0.1.0"
 
 [[package]]
-name = "day-07"
+name = "aoc-2025-day-07"
 version = "0.1.0"
 
 [[package]]
-name = "day-08"
+name = "aoc-2025-day-08"
 version = "0.1.0"
 
 [[package]]
-name = "day-09"
-version = "0.1.0"
-dependencies = [
- "itertools",
-]
-
-[[package]]
-name = "day-10"
+name = "aoc-2025-day-09"
 version = "0.1.0"
 dependencies = [
  "itertools",
 ]
 
 [[package]]
-name = "day-11"
+name = "aoc-2025-day-10"
+version = "0.1.0"
+dependencies = [
+ "itertools",
+]
+
+[[package]]
+name = "aoc-2025-day-11"
 version = "0.1.0"
 
 [[package]]
-name = "day-12"
+name = "aoc-2025-day-12"
+version = "0.1.0"
+
+[[package]]
+name = "aoc-2026-day-01"
 version = "0.1.0"
 
 [[package]]
